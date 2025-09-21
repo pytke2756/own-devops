@@ -29,4 +29,22 @@
             <mirrorOf>*</mirrorOf>
         </mirror>
     </mirrors>
+
+    <!--
+    Akár ide is rakhatod a sonar profilet (biztonságosabb) ide akár cliből is be tudod tölteni az envből
+    Benne hagytam ennek a projektnek a repoójában most, tanulás céljából
+-->
+    <profiles>
+        <profile>
+            <id>sonar</id>
+            <activation>
+                <activeByDefault>false</activeByDefault>
+            </activation>
+            <properties>
+                <sonar.projectKey>java-test</sonar.projectKey>
+                <sonar.host.url>http://localhost:9000</sonar.host.url>
+                <sonar.token>TOKEN</sonar.token>
+            </properties>
+        </profile>
+    </profiles>
 </settings>
