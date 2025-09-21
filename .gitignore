@@ -34,7 +34,7 @@ build/
 ### Mac OS ###
 .DS_Store
 
-docker/nexus-data
-docker/sonar-data
-docker/sonar-extensions
-docker/sonar-logs
+docker/nexus-data/*
+docker/sonar-data/*
+docker/sonar-extensions/*
+docker/sonar-logs/*
