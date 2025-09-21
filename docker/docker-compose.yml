@@ -9,3 +9,16 @@ services:
     volumes:
       - ./nexus-data:/nexus-data
     restart: always
+
+  sonarqube:
+    image: sonarqube:community
+    container_name: sonarqube
+    ports:
+      - "9000:9000"
+    environment:
+      SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: "true"
+    volumes:
+      - ./sonar-data:/opt/sonarqube/data
+      - ./sonar-extensions:/opt/sonarqube/extensions
+      - ./sonar-logs:/opt/sonarqube/logs
+    restart: always
