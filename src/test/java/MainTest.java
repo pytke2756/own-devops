@@ -8,4 +8,9 @@ public class MainTest {
     void testSonarPassed() {
         assertEquals(1,1);
     }
+
+    @Test
+    void testSonarSecondPassed() {
+        assertEquals(1,1);
+    }
 }
