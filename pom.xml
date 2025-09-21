@@ -28,6 +28,24 @@
         </repository>
     </distributionManagement>
 
+    <!-- SonarQube profile -->
+    <profiles>
+        <profile>
+            <id>sonar</id>
+            <activation>
+                <activeByDefault>false</activeByDefault>
+            </activation>
+            <properties>
+                <sonar.projectKey>java-test</sonar.projectKey>
+                <sonar.host.url>http://localhost:9000</sonar.host.url>
+                <sonar.token>sqp_16253bec1fca0b6eb39190fec2f46e0433876192</sonar.token>
+                <!-- a login/password deprecated, de példának itt hagyom-->
+<!--                <sonar.login>admin</sonar.login>-->
+<!--                <sonar.password>admin</sonar.password>-->
+            </properties>
+        </profile>
+    </profiles>
+
     <dependencies>
         <!-- JUnit 5 -->
         <dependency>
