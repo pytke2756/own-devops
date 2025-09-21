@@ -6,7 +6,7 @@
 
     <groupId>org.home</groupId>
     <artifactId>java-test</artifactId>
-    <version>1.1-SNAPSHOT</version>
+    <version>1.2-SNAPSHOT</version>
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
@@ -29,22 +29,22 @@
     </distributionManagement>
 
     <!-- SonarQube profile -->
-<!--    <profiles>-->
-<!--        <profile>-->
-<!--            <id>sonar</id>-->
-<!--            <activation>-->
-<!--                <activeByDefault>false</activeByDefault>-->
-<!--            </activation>-->
-<!--            <properties>-->
-<!--                <sonar.projectKey>java-test</sonar.projectKey>-->
-<!--                <sonar.host.url>http://localhost:9000</sonar.host.url>-->
-<!--                <sonar.token>sqp_16253bec1fca0b6eb39190fec2f46e0433876192</sonar.token>-->
-<!--                &lt;!&ndash; a login/password deprecated, de példának itt hagyom&ndash;&gt;-->
-<!--&lt;!&ndash;                <sonar.login>admin</sonar.login>&ndash;&gt;-->
-<!--&lt;!&ndash;                <sonar.password>admin</sonar.password>&ndash;&gt;-->
-<!--            </properties>-->
-<!--        </profile>-->
-<!--    </profiles>-->
+    <profiles>
+        <profile>
+            <id>sonar</id>
+            <activation>
+                <activeByDefault>false</activeByDefault>
+            </activation>
+            <properties>
+                <sonar.projectKey>java-test</sonar.projectKey>
+                <sonar.host.url>http://localhost:9000</sonar.host.url>
+                <sonar.token>sqp_16253bec1fca0b6eb39190fec2f46e0433876192</sonar.token>
+                <!-- a login/password deprecated, de példának itt hagyom-->
+<!--                <sonar.login>admin</sonar.login>-->
+<!--                <sonar.password>admin</sonar.password>-->
+            </properties>
+        </profile>
+    </profiles>
 
     <dependencies>
         <!-- JUnit 5 -->
