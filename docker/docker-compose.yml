@@ -16,6 +16,8 @@ services:
     ports:
       - "9000:9000"
     environment:
+        # Kikapcsolja az Elasticsearch bootstrapping ellenőrzéseit.
+        # Így a konténer minden környezetben elindul, még ha a Linux beállítások nem tökéletesek.
       SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: "true"
     volumes:
       - ./sonar-data:/opt/sonarqube/data
