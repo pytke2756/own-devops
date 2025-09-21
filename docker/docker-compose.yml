@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  nexus:
+    image: sonatype/nexus3:latest
+    container_name: nexus-test
+    ports:
+      - "8081:8081"   # Nexus UI
+    volumes:
+      - ./nexus-data:/nexus-data
+    restart: always
