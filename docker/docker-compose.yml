@@ -24,3 +24,11 @@ services:
       - ./sonar-extensions:/opt/sonarqube/extensions
       - ./sonar-logs:/opt/sonarqube/logs
     restart: always
+
+  gitlab-runner:
+    image: gitlab/gitlab-runner:latest
+    container_name: gitlab-runner
+    restart: always
+    volumes:
+      - ./gitlab-runner/config:/etc/gitlab-runner
+      - /var/run/docker.sock:/var/run/docker.sock
